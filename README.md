@@ -1,1 +1,6 @@
-readme de exeemplo
+readme de exemplo
+
+lembrei do comando: git commit
+
+
+
